@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Budget Tracker</h1>
+    <form id="budget-form">
+      <div class="form-row">
+        <select id="type">
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+        <input id="description" type="text" placeholder="Description" required>
+        <input id="amount" type="number" step="0.01" placeholder="Amount" required>
+      </div>
+      <div style="text-align: center;">
+        <button type="submit">Add Entry</button>
+      </div>
+    </form>
+
+    <div class="summary">
+      <div class="card">
+        Balance
+        <strong id="balance">$0.00</strong>
+      </div>
+      <div class="card">
+        Income
+        <strong id="income">$0.00</strong>
+      </div>
+      <div class="card">
+        Expenses
+        <strong id="expense">$0.00</strong>
+      </div>
+    </div>
+
+    <ul id="transactions"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
